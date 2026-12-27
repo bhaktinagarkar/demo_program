@@ -1,1 +1,3 @@
 print("bhakti")
+name="bhakti"
+print(name.upper())
