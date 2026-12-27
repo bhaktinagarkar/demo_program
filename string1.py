@@ -34,3 +34,20 @@ print("Engineering"[-2])
 #5. Take a word from the user and print its first and last characters.
 word = input("Enter a word: ")
 print(word[0] + word[-1])
+
+##################   11. lstrip() – Remove Left Spaces    ##################3
+#1. Remove left-side spaces from "   Python".
+print("       python".lstrip())
+
+#2. Take a name with extra left spaces and clean it.
+name = input ("Enter your name with extra left spaces :")
+name =name .lstrip()
+print(name)
+
+#3. Remove left-side spaces from "   Hello World   ".
+print("    hello world    " .lstrip())
+
+#4. Take a sentence from the user and remove left-side spaces.
+sentence = input ("Enter sentence with extra left spaces:")
+sentence = sentence.lstrip()
+print(sentence)

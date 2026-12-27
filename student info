@@ -1,0 +1,45 @@
+print("****======================= STUDENT INFORMATION =======================****")
+# take a input form user ""
+name = input("Enter student name: ")
+age = input("Enter student age: ")
+grade = input("Enter student grade: ")
+department = input("Enter department name: ")
+
+print("****======================= STUDENT INFORMATION =======================****")
+print("Student Information:")
+print("Name:", name)
+print("Age:", age)
+print("Grade:", grade)
+print("Department:", department)
+
+print("**********========================  STUDENT INFORMATION USING ALL STRING FUNCTIONS  =======================****")
+
+print("******** ====== strip() - remove space from both side ======= ***********")
+
+name = name.strip()
+age = age.strip()
+grade = grade.strip()
+department = department.strip()
+
+print(" **** ============= len() - length of string ========= ******* ")
+print("Length of Name:", len(name))
+print("Length of Age:", len(age))
+print("Length of Grade:", len(grade))
+print("Length of Department:", len(department))
+
+print("******** ======== upper() -  conver string to upper case ========********")
+name = name .upper()
+age = age .upper()
+grade = grade .upper()
+department = department .upper()
+
+print("*** ========== count () - count the number of occurrences of a substring in a string ======****")
+name_count = name.count ("A")
+print("Number of occurrences of 'A' in Name:", name_count)
+age_count = age .count("2")
+print("number of occurrence of 2 in age :" ,age_count )
+grade_count = grade .count("A")
+print("number of occurrence of A in grade :" ,grade_count )
+department_count = department .count("C")
+print("number of occurrence of C in department :" ,department_count )
+
